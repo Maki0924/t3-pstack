@@ -2,6 +2,14 @@
 
 This file is the release changelog, with one `## <version> - <title>` entry per release, newest first. The Cursor-to-T3 rewrite rules live in [`tools/substitutions.json`](tools/substitutions.json), and the [sync boundary](CONTRIBUTING.md#the-sync-boundary) in `CONTRIBUTING.md` defines how a change to upstream's skill content is declared.
 
+## 2.9.1-maki.1 - PR を日本語で作る（Maki0924 のフォーク）
+
+2.9.1 の上に、PR のタイトルと本文を日本語で書く決まりを足した。
+
+- `poteto-mode/playbooks/opening-a-pr.md`: タイトルは `type(scope): 件名`（件名は日本語）。本文は日本語で、見出しは順に `## なぜ`・`## 変えたこと`・`## 範囲`・`## 採らなかった案`・`## 影響範囲`・`## 確かめたこと`。technical-writing の英語向けの規則は日本語の本文に当てはめない。
+- `poteto-mode/worker.md`: サブエージェントが開く PR も同じ決まりにした（新しく fork として宣言）。
+- `poteto-mode/SKILL.md`: PR の冒頭の見出しを `## なぜ` にした。
+
 ## 2.9.1 - /statechart says the same in shorter sentences
 
 t3-pstack moves to Lauren Tan's pstack at cursor/plugins `eb55343` ([pstack #1389](https://github.com/cursor/plugins/pull/1389)) for all three components, and pstack's version moves from 0.15.49 to 0.15.50. Only the `statechart` skill changed upstream. cursor-team-kit and thermos have no change between `4d5593e` and `eb55343`, and their pins move with pstack's.
